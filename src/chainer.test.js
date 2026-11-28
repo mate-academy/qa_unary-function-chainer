@@ -28,7 +28,6 @@ describe('chainer', () => {
     const fMock3 = jest.fn(x => x - 3);
 
     const chainedFunction = chainer([fMock1, fMock2, fMock3]);
-    const result = chainedFunction(5);
 
     expect(fMock1).toHaveBeenCalledWith(5);
     expect (fMock2).toHaveBeenCalledWith(6);
